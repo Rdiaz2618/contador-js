@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CONTADOR</title>
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Mi contador</h1>
+    </header>
+
+    <main>
+      <div class="box-card">
+        <article class="card">
+          <img src="./assets/images/auto-rosa.jpg" alt="auto rosa" />
+          <h3>Precio base: $<span id="precio">5300000</span></h3>
+
+          <div class="container-text">
+            <h4>Cantidad:</h4>
+            <button
+              onclick="
+                var cantidad = document.querySelector('#cantidad');
+                var numeroNegativo = Number(cantidad.innerHTML);
+
+                if (numeroNegativo > 0) {
+                  numeroNegativo--;
+                  cantidad.innerHTML = numeroNegativo;
+
+                  var precio = document.querySelector('#precio');
+                  var precioBase = Number(precio.innerHTML); 
+                
+
+                  var total = document.querySelector('#total');
+                  total.innerHTML = precioBase * numeroNegativo;
+                }
+              "
+            >
+              -
+            </button>
+
+            <span id="cantidad">0</span>
+
+
+            <button
+              onclick="
+                var cantidad = document.querySelector('#cantidad');
+                var numeroPositivo = cantidad.innerHTML;
+                var resultado = Number(numeroPositivo) + 1;
+                cantidad.innerHTML = resultado;
+
+                var precio = document.querySelector('#precio');
+                var precioBase = Number(precio.innerHTML);
+        
+
+                var total = document.querySelector('#total');
+                var totalPagar = precioBase * Number(cantidad.innerHTML);
+                total.innerHTML = totalPagar.toLocaleString('es-CL');
+              "
+            >
+              +
+            </button>
+          </div>
+        </article>
+      </div>
+
+      <h3>Total a pagar:$<span id="total">0</span></h3>
+    </main>
+
+  </body>
+</html>
