@@ -21,8 +21,8 @@ Esta aplicación permite aumentar y disminuir la cantidad de un producto y calcu
 
 ## 🌐 Demo
 
-https://TU-USUARIO.github.io/contador-js/
+https://rdiaz2618.github.io/contador-js/
 
 ## 📂 Repositorio
 
-https://github.com/TU-USUARIO/NOMBRE-DEL-REPOSITORIO
+https://github.com/rdiaz2618/contador-js
